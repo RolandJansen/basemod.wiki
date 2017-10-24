@@ -9,5 +9,8 @@ These are the steps to build the toolstack (see the mentioned article for detail
 1. Generate a basic React app with `create-react-app`
 2. Add Electron framework: `npm install --save-dev electron`
 3. Add an electron start script that also starts the dev server (`electron-starter.js`)
-4. Add an entry point and run target to package.json to start electron
+4. Add an entry point and run target to package.json to start electron and react
+5. Add node-foreman to get dev servers to run nicely together
+6. TODO: Add bootstrap, flow, an icon set, linting, testrunner, ci integration
 
+I use Atom as an editor. Besides other stuff I installed the `language-babel` package to get syntax highlighting for ES201x, React JSX and Flow.
