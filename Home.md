@@ -16,3 +16,5 @@ These are the steps to build the toolstack (see the mentioned article for detail
 I use Atom as an editor. Besides other stuff I installed the `language-babel` package to get syntax highlighting for ES201x, React JSX and Flow.
 
 The app architecture is a mixture inspired by [this](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1) and [this](https://daveceddia.com/react-project-structure/) article.
+
+There's a [video tutorial](https://www.youtube.com/watch?v=8dp7lW3DZEg) for reactstrap and it has a [repo](https://github.com/johnazre/reactstrap-intro-youtube) which is worth a look.
