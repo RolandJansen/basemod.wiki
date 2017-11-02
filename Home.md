@@ -13,6 +13,9 @@ These are the steps to build the toolstack (see the mentioned article for detail
 5. Add node-foreman to get dev servers to run nicely together
 6. TODO: Add bootstrap, flow, an icon set, linting, testrunner, ci integration
 
+*** Flow ***
+There were some minor problems installing flow. It has a seperate dev server which crashes when errors in the code are found. This means I can't use it for hot-reload. The Atom IDE also didn't work at all (Win10) but the nuclide extension for Atom did. I had to install flow globally to get it to work (which could cause version conflicts in the future). I decided to exclude flow from hot reloading but use the editor extension.
+
 I use Atom as an editor. Besides other stuff I installed the `language-babel` package to get syntax highlighting for ES201x, React JSX and Flow.
 
 The app architecture is a mixture inspired by [this](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1) and [this](https://daveceddia.com/react-project-structure/) article.
